@@ -9,7 +9,6 @@ build/
 src/generated/
 
 # Environment variables
-.env
 
 # Generated docs
 docs/swagger.yaml
@@ -33,12 +32,11 @@ Thumbs.db
 
 # Logs
 *.log
-logs/
 
 # Editor and IDE directories
 .idea/
-.vscode/
 *.swp
 *.swo
 *.sublime-project
 *.sublime-workspace
+config.bat
